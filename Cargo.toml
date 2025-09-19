@@ -1,0 +1,9 @@
+[package]
+name = "sdl3-fps"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sdl3 = { git = "https://github.com/vhspace/sdl3-rs", branch = "master", features = ["image", "unsafe_textures"] }
+sdl3-sys = { version = "*", features = ["build-from-source"] }
+sdl3-image-sys = { version = "*", features = ["build-from-source"] }
