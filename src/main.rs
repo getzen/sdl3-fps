@@ -1,4 +1,3 @@
-
 use std::io::Write;
 use std::time::Instant;
 
@@ -12,11 +11,11 @@ pub fn run() -> Result<(), Box<dyn std::error::Error>> {
     let video_subsystem = sdl_context.video()?;
 
     // "0" is off, "1" is on. Must be set here, before building the window.
-    //sdl3::hint::set(sdl3::hint::names::RENDER_VSYNC, "0");
+    // sdl3::hint::set(sdl3::hint::names::RENDER_VSYNC, "0");
     // See below for a more flexible way to turn vsync on and off.
 
     let window = video_subsystem
-        .window("sdl3-fps", 800, 800) // logical size
+        .window("sdl3-fps", 800, 800)
         .position_centered()
         .high_pixel_density()
         .resizable()
